@@ -1,0 +1,19 @@
+{
+  "name": "milestone-locked-wave-escrow",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "3.0.4",
+    "hardhat": "2.22.3"
+  },
+  "dependencies": {
+    "@chainlink/contracts": "1.2.0",
+    "@drips-network/drips-protocol": "1.4.0",
+    "dotenv": "16.4.5"
+  }
+}
